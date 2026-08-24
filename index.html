@@ -41,18 +41,18 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .hero-kicker::before{content:'';width:32px;height:1px;background:var(--gold)}
 .hero-h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,6vw,5.5rem);color:var(--white);line-height:1.08;max-width:820px;margin-bottom:2rem;letter-spacing:-.02em}
 .hero-h1 em{color:var(--gold);font-style:italic}
-.hero-body{font-size:1rem;color:var(--muted);max-width:540px;line-height:1.95;margin-bottom:2.8rem;font-weight:300}
+.hero-body{font-size:1rem;color:var(--muted);max-width:560px;line-height:1.95;margin-bottom:2.6rem;font-weight:300}
 .hero-body strong{color:var(--text);font-weight:500}
-.hero-actions{display:flex;gap:1rem;margin-bottom:4rem}
 .btn-primary{background:var(--gold);color:var(--navy);padding:.85rem 2rem;border-radius:5px;font-weight:700;font-size:.88rem;text-decoration:none;transition:background .2s,transform .15s}
 .btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}
 .btn-secondary{background:transparent;color:var(--gold);border:1px solid rgba(201,168,76,.3);padding:.85rem 2rem;border-radius:5px;font-weight:500;font-size:.88rem;text-decoration:none;transition:all .2s}
 .btn-secondary:hover{border-color:var(--gold);background:rgba(201,168,76,.06)}
-.hero-achievements{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem 3rem;border-top:1px solid var(--border);padding-top:2.3rem;max-width:800px}
-.achv-item{display:flex;align-items:flex-start;gap:.75rem}
-.achv-icon{font-size:1.05rem;line-height:1.6;flex-shrink:0}
-.achv-text{font-size:.85rem;color:var(--muted);line-height:1.6}
-.achv-text strong{color:var(--text);font-weight:600}
+.hero-achievements{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;border-top:1px solid var(--border);padding-top:2.2rem;max-width:100%}
+.achv-item{padding-right:1.6rem;border-right:1px solid var(--border)}
+.achv-item:last-child{border-right:none;padding-right:0}
+.achv-icon{font-size:1.2rem;line-height:1;display:block;margin-bottom:.65rem}
+.achv-title{font-size:.82rem;color:var(--text);font-weight:600;line-height:1.45;margin-bottom:.35rem}
+.achv-sub{font-size:.76rem;color:var(--muted);line-height:1.5}
 
 /* SECTIONS */
 .section{padding:6rem 4rem}
@@ -159,12 +159,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .skill-tags{display:flex;flex-wrap:wrap;gap:.5rem}
 .skill-tag{background:rgba(255,255,255,.05);color:var(--muted);padding:.4rem .9rem;border-radius:50px;font-size:.8rem;font-weight:500;border:1px solid rgba(255,255,255,.07);transition:border-color .2s,color .2s}
 .skill-tag:hover{border-color:rgba(201,168,76,.3);color:var(--gold)}
-.skills-compact{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}
-.skill-row{padding:1.15rem 0;border-bottom:1px solid var(--border)}
-.skill-row:last-child{border-bottom:none}
-.skill-row-title{font-size:.72rem;text-transform:uppercase;letter-spacing:.13em;color:var(--gold);font-weight:700;margin-bottom:.7rem}
-.skill-row-tags{display:flex;flex-wrap:wrap;gap:.45rem}
-.skill-row-tags .skill-tag{font-size:.76rem;padding:.34rem .8rem}
+.skills-grid-4{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.skill-card-sm{background:var(--navy2);border:1px solid var(--border);border-radius:12px;padding:1.7rem 1.8rem;transition:border-color .2s}
+.skill-card-sm:hover{border-color:rgba(201,168,76,.3)}
+.skill-card-sm-title{font-size:.76rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);font-weight:700;margin-bottom:1rem}
+.skill-card-sm-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.skill-card-sm-tags .skill-tag{font-size:.76rem;padding:.34rem .8rem}
 
 /* CONTACT */
 #contact{padding:6rem 4rem;text-align:center;background:var(--navy2)}
@@ -199,14 +199,16 @@ footer{text-align:center;padding:1.8rem;border-top:1px solid var(--border);color
   nav{padding:.9rem 1.5rem}
   #hero,.section,#contact{padding-left:1.5rem;padding-right:1.5rem}
   .project-block{grid-template-columns:1fr;gap:2.5rem}.project-block.flip{direction:ltr}
-  .hero-achievements{grid-template-columns:1fr;gap:1.1rem}
+  .hero-achievements{grid-template-columns:1fr;gap:1.3rem}
+  .achv-item{border-right:none;padding-right:0;padding-bottom:1.1rem;border-bottom:1px solid var(--border)}
+  .achv-item:last-child{border-bottom:none;padding-bottom:0}
   .exp-row{grid-template-columns:1fr;gap:.4rem}
   .about-cards{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr;gap:2.8rem;text-align:center}
   .contact-info .contact-links{justify-content:center}
   .form-row{grid-template-columns:1fr}
   .proj-grid{grid-template-columns:1fr}
-  .skills-compact{grid-template-columns:1fr;column-gap:0}
+  .skills-grid-4{grid-template-columns:1fr;gap:1.1rem}
   .proj-filter-bar{gap:.5rem}
   .proj-filter-btn{padding:.5rem 1rem;font-size:.76rem}
   .proj-modal-overlay{padding:1.2rem .8rem}
@@ -261,18 +263,14 @@ footer{text-align:center;padding:1.8rem;border-top:1px solid var(--border);color
     I find what the<br/>data is actually<br/>trying to say.<em>.</em>
   </h1>
   <p class="hero-body">
-    Data analysis. Business intelligence. Operational insights. Strategic decisions.<br/>
+    Turning complex financial, operational, and business data into insights that support better decisions.<br/>
     <strong>Eight projects. Four companies. One through line: turning complexity into clarity.</strong>
   </p>
-  <div class="hero-actions">
-    <a class="btn-primary" href="#projects">View Projects</a>
-    <a class="btn-secondary" href="https://www.linkedin.com/in/sushmithagutha" target="_blank">LinkedIn ↗</a>
-  </div>
   <div class="hero-achievements">
-    <div class="achv-item"><span class="achv-icon">🎓</span><span class="achv-text">Earned an <strong>MBA in Business Analytics</strong> from DePaul University</span></div>
-    <div class="achv-item"><span class="achv-icon">📊</span><span class="achv-text">Identified <strong>~64,000 days of unused capacity</strong> (~15%) through utilization analysis</span></div>
-    <div class="achv-item"><span class="achv-icon">⚡</span><span class="achv-text">Reduced manual reporting effort by <strong>~30%</strong> by centralizing financial and HR reporting in Power BI</span></div>
-    <div class="achv-item"><span class="achv-icon">📈</span><span class="achv-text">Reduced operating costs by <strong>~10%</strong> through inventory optimization and supplier renegotiation</span></div>
+    <div class="achv-item"><span class="achv-icon">🎓</span><div class="achv-title">Earned an MBA in Business Analytics</div><div class="achv-sub">DePaul University</div></div>
+    <div class="achv-item"><span class="achv-icon">📊</span><div class="achv-title">Identified ~15% unused capacity</div><div class="achv-sub">Equivalent to ~64,000 capacity days</div></div>
+    <div class="achv-item"><span class="achv-icon">⚡</span><div class="achv-title">Reduced manual reporting effort by ~30%</div><div class="achv-sub">Through centralized Power BI reporting</div></div>
+    <div class="achv-item"><span class="achv-icon">📈</span><div class="achv-title">Reduced operating costs by ~10%</div><div class="achv-sub">Through inventory optimization and supplier renegotiation</div></div>
   </div>
 </section>
 
@@ -738,52 +736,46 @@ footer{text-align:center;padding:1.8rem;border-top:1px solid var(--border);color
   <h2 class="s-heading">What I bring<br/>to the table.</h2>
   <div class="divider"></div>
 
-  <div class="skills-compact">
-    <div class="skill-row">
-      <div class="skill-row-title">Analytics &amp; BI</div>
-      <div class="skill-row-tags">
+  <div class="skills-grid-4">
+    <div class="skill-card-sm">
+      <div class="skill-card-sm-title">Analytics &amp; BI</div>
+      <div class="skill-card-sm-tags">
         <span class="skill-tag">Power BI</span>
         <span class="skill-tag">Tableau</span>
         <span class="skill-tag">Advanced Excel</span>
+        <span class="skill-tag">Power Query</span>
         <span class="skill-tag">KPI Reporting</span>
         <span class="skill-tag">Dashboard Development</span>
       </div>
     </div>
 
-    <div class="skill-row">
-      <div class="skill-row-title">Data &amp; SQL</div>
-      <div class="skill-row-tags">
+    <div class="skill-card-sm">
+      <div class="skill-card-sm-title">Data &amp; SQL</div>
+      <div class="skill-card-sm-tags">
         <span class="skill-tag">SQL</span>
+        <span class="skill-tag">R</span>
         <span class="skill-tag">Snowflake</span>
-        <span class="skill-tag">Power Query</span>
         <span class="skill-tag">ETL</span>
         <span class="skill-tag">Data Modeling</span>
+        <span class="skill-tag">Data Cleaning</span>
       </div>
     </div>
 
-    <div class="skill-row">
-      <div class="skill-row-title">Business &amp; Finance</div>
-      <div class="skill-row-tags">
+    <div class="skill-card-sm">
+      <div class="skill-card-sm-title">Business, Finance &amp; Operations</div>
+      <div class="skill-card-sm-tags">
         <span class="skill-tag">Financial Analysis</span>
         <span class="skill-tag">Forecasting</span>
         <span class="skill-tag">Variance Analysis</span>
         <span class="skill-tag">Root-Cause Analysis</span>
-      </div>
-    </div>
-
-    <div class="skill-row">
-      <div class="skill-row-title">Operations</div>
-      <div class="skill-row-tags">
         <span class="skill-tag">Capacity Analysis</span>
         <span class="skill-tag">Process Improvement</span>
-        <span class="skill-tag">Inventory Analysis</span>
-        <span class="skill-tag">Stakeholder Reporting</span>
       </div>
     </div>
 
-    <div class="skill-row">
-      <div class="skill-row-title">AI &amp; Productivity</div>
-      <div class="skill-row-tags">
+    <div class="skill-card-sm">
+      <div class="skill-card-sm-title">AI &amp; Productivity</div>
+      <div class="skill-card-sm-tags">
         <span class="skill-tag">AI-Assisted Analysis</span>
         <span class="skill-tag">Research</span>
         <span class="skill-tag">SQL Development</span>
