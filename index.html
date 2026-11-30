@@ -153,6 +153,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:cen
 .exp-right h3{font-size:1rem;color:var(--white);font-weight:600;margin-bottom:.45rem}
 .exp-right p{color:var(--muted);font-size:.87rem;line-height:1.75}
 .exp-right strong{color:var(--text);font-weight:500}
+.exp-right ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.exp-right li{position:relative;padding-left:1.1rem;color:var(--muted);font-size:.87rem;line-height:1.75}
+.exp-right li::before{content:'';position:absolute;left:0;top:.78em;width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.75}
 
 /* SKILLS */
 .skill-tags{display:flex;flex-wrap:wrap;gap:.5rem}
@@ -257,7 +260,7 @@ footer{text-align:center;padding:1.8rem;border-top:1px solid var(--border);color
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-kicker">Data Analyst · Chicago, IL</div>
+  <div class="hero-kicker">Data Analyst · Arizona, USA</div>
   <h1 class="hero-h1">
     I find what the<br/>data is actually<br/>trying to say.<em>.</em>
   </h1>
@@ -794,31 +797,61 @@ footer{text-align:center;padding:1.8rem;border-top:1px solid var(--border);color
   <div class="divider"></div>
   <div class="exp-list">
     <div class="exp-row">
-      <div><div class="exp-when">Sept 2025 - Present</div><div class="exp-co">Chicago, IL</div></div>
+      <div><div class="exp-when">Oct 2026 - Present</div><div class="exp-co">Arizona, USA</div></div>
       <div class="exp-right">
-        <h3>Financial Data Analyst - Get Hire Technology Inc (Creative Planning)</h3>
-        <p>Benchmarked Target Date Funds across 10+ asset managers against a <strong>~$1.7T AUM industry reference</strong>, evaluating glide paths, risk-return profiles, and Capital Market Assumptions to support portfolio positioning decisions.</p>
+        <h3>Systems Coordinator - DHL Supply Chain</h3>
+        <ul>
+          <li>Support warehouse operations using Manhattan WMS, covering inbound, outbound, and inventory management processes.</li>
+          <li>Troubleshoot warehouse system issues involving RF scanners, Zebra printers, and other operational technologies.</li>
+          <li>Coordinate with warehouse operations and IT teams to resolve system disruptions and maintain smooth workflows.</li>
+          <li>Use SQL to query, analyze, and validate operational data to support reporting and warehouse process improvements.</li>
+        </ul>
       </div>
     </div>
     <div class="exp-row">
-      <div><div class="exp-when">Jul 2025 - Aug 2025</div><div class="exp-co">Chicago, IL</div></div>
+      <div><div class="exp-when">Sept 2026 - Oct 2026</div><div class="exp-co">Chicago, USA</div></div>
+      <div class="exp-right">
+        <h3>Global Enrollment Management Assistant - IES Abroad</h3>
+        <ul>
+          <li>Processed and validated <strong>2,000+</strong> student application records and documents across Salesforce and enrollment systems.</li>
+          <li>Conducted data quality audits, identified discrepancies, and improved data accuracy and consistency.</li>
+          <li>Supported recurring operational reporting and streamlined manual data validation processes.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-row">
+      <div><div class="exp-when">Jul 2025 - Aug 2025</div><div class="exp-co">Chicago, USA</div></div>
       <div class="exp-right">
         <h3>Data Analyst - IES Abroad</h3>
-        <p>Built Power BI dashboards integrating <strong>20+ data sources</strong> across housing and HR operations, analyzing utilization, headcount, insurance, and workforce trends. Identified <strong>~64,000 days (~15%) of unused housing capacity</strong>, surfacing a previously unquantified cost opportunity.</p>
-      </div>
-    </div>
-    <div class="exp-row">
-      <div><div class="exp-when">Jan 2025 - Jun 2025</div><div class="exp-co">Houston, TX (Remote)</div></div>
-      <div class="exp-right">
-        <h3>Data Analyst - American Red Cross</h3>
-        <p>Centralized fragmented financial and HR data into a single Power BI reporting system, reducing manual reporting effort by <strong>~30%</strong> and keeping budget tracking within <strong>2% of quarterly targets</strong>.</p>
+        <ul>
+          <li>Conducted market research and housing analytics on London's student accommodation market, mapping <strong>20+</strong> housing providers.</li>
+          <li>Built Power BI dashboards analyzing FY24-25 housing utilization, identifying nearly <strong>15%</strong> of housing days as unallocated.</li>
+          <li>Developed HR analytics dashboards covering workforce trends, benefits, salary budgets, and FTE distribution.</li>
+          <li>Translated complex datasets into interactive dashboards and presentations to support management decision-making.</li>
+        </ul>
       </div>
     </div>
     <div class="exp-row">
       <div><div class="exp-when">Aug 2023 - May 2024</div><div class="exp-co">India</div></div>
       <div class="exp-right">
         <h3>Operations Analyst - Rishi Poultry Farm</h3>
-        <p>Performed cost modeling and variance analysis across a 20-acre operation, <strong>reducing operating costs by ~10%</strong> through inventory optimization and supplier renegotiation.</p>
+        <ul>
+          <li>Managed financial and operational performance for a 20-acre production facility, including budgeting, expense tracking, and variance analysis.</li>
+          <li>Reduced operating costs by <strong>10%</strong> through inventory optimization and improved resource utilization.</li>
+          <li>Coordinated a workforce of <strong>45+</strong> employees, improving scheduling and operational workflows.</li>
+          <li>Developed performance reports and analyzed sales and production data to support business decisions.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-row">
+      <div><div class="exp-when">Jan 2023 - Mar 2023</div><div class="exp-co">Madurai, India</div></div>
+      <div class="exp-right">
+        <h3>Rural Agricultural Work Experience (RAWE) Trainee - Tamil Nadu Agricultural University</h3>
+        <ul>
+          <li>Conducted field studies examining farmers' adoption of agricultural technologies and their impact on productivity.</li>
+          <li>Evaluated high-tech and low-cost farming practices to identify opportunities for improving income and reducing costs.</li>
+          <li>Collected field data, interacted with farmers, and provided recommendations for sustainable agricultural practices.</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -917,7 +950,7 @@ footer{text-align:center;padding:1.8rem;border-top:1px solid var(--border);color
   </div>
 </section>
 
-<footer>© 2026 Sushmitha Gutha &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; Chicago, IL</footer>
+<footer>© 2026 Sushmitha Gutha &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; Arizona, USA</footer>
 
 <script>
 (function(){
